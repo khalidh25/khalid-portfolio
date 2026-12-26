@@ -53,7 +53,7 @@ footer{text-align:center;color:var(--muted);padding:34px 20px;border-top:1px sol
 <p class="hello">Hello, I am</p>
 <h1>Khalid <span>Hussain</span></h1>
 <div class="typing">I am a <span id="typed"></span><span class="cursor"></span></div>
-<p>BS Software Engineering student at the University of Larkano, from Larkano, Sindh, Pakistan. Learning C++, Java &amp; Swift, and interested in AI in Education.</p>
+<p>BS Software Engineering student at the University of Larkano, from Larkano, Sindh, Pakistan. Learning C++, Java, Swift &amp; Python, and interested in AI in Education.</p>
 <div><a class="btn primary" href="https://github.com/khalidh25" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/khalid-hussain-425950436" target="_blank" rel="noopener">LinkedIn</a></div>
 </header>
 <main>
@@ -74,6 +74,7 @@ footer{text-align:center;color:var(--muted);padding:34px 20px;border-top:1px sol
 <div class="card"><div class="icon">&#9881;&#65039;</div><h3>C++</h3><p>Building strong programming fundamentals and problem-solving skills.</p></div>
 <div class="card"><div class="icon">&#9749;</div><h3>Java</h3><p>Learning object-oriented programming and application development.</p></div>
 <div class="card"><div class="icon">&#128038;</div><h3>Swift</h3><p>Exploring iOS app development with Apple's modern language.</p></div>
+<div class="card"><div class="icon">&#128013;</div><h3>Python</h3><p>Learning Python for programming, problem-solving and AI.</p></div>
 <div class="card"><div class="icon">&#129302;</div><h3>AI in Education</h3><p>Interested in how AI can personalise and improve learning.</p></div>
 </div>
 </section>
@@ -86,7 +87,7 @@ footer{text-align:center;color:var(--muted);padding:34px 20px;border-top:1px sol
 </main>
 <footer><p>Khalid Hussain &mdash; Larkano, Sindh, Pakistan</p></footer>
 <script>
-const roles=['Software Engineering Student','C++ Learner','Java Learner','Swift Learner','AI in Education Enthusiast'];
+const roles=['Software Engineering Student','C++ Learner','Java Learner','Swift Learner','Python Learner','AI in Education Enthusiast'];
 let r=0,c=0,deleting=false;const el=document.getElementById('typed');
 function type(){const word=roles[r];el.textContent=word.slice(0,c);let delay=deleting?45:85;if(!deleting&&c===word.length){delay=1600;deleting=true;}else if(deleting&&c===0){deleting=false;r=(r+1)%roles.length;delay=350;}c+=deleting?-1:1;setTimeout(type,delay);}
 type();
