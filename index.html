@@ -1,105 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khalid Hussain | Portfolio</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#0b1220;--card:#111c30;--text:#e5edf7;--muted:#9fb0c3;--accent:#38bdf8;--accent2:#2dd4bf}
-html{scroll-behavior:smooth}
-body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(11,18,32,.82);backdrop-filter:blur(10px)}
-nav .logo{font-weight:800;letter-spacing:.5px;white-space:nowrap}
-nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-weight:600;transition:color .3s;white-space:nowrap}
-nav a:hover{color:var(--accent)}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 80px;background:linear-gradient(120deg,#0b1220,#123a6d,#0f766e,#1e1b4b);background-size:300% 300%;animation:gradientMove 14s ease infinite}
-@keyframes gradientMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-.hero .hello{color:var(--accent2);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:.85rem}
-.hero h1{font-size:clamp(2.6rem,8vw,4.8rem);line-height:1.1;margin:14px 0}
-.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.typing{font-size:clamp(1.15rem,3.5vw,1.6rem);color:#dbeafe;min-height:2.4em}
-#typed{color:var(--accent);font-weight:700}
-.cursor{display:inline-block;width:3px;height:1em;background:var(--accent2);vertical-align:-2px;animation:blink 1s step-end infinite}
-@keyframes blink{50%{opacity:0}}
-.hero p{color:var(--muted);max-width:640px;margin:10px 0 28px}
-.btn{display:inline-block;padding:13px 28px;margin:6px;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .3s,box-shadow .3s}
-.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#06202e}
-.btn.ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
-.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(56,189,248,.35)}
-main{max-width:1020px;margin:0 auto;padding:70px 20px 40px}
-section{margin-bottom:64px}
-h2{font-size:2rem;margin-bottom:8px}
-h2::after{content:'';display:block;width:64px;height:4px;border-radius:4px;margin-top:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
-.lead{color:var(--muted);margin:14px 0}
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
-.reveal.visible{opacity:1;transform:none}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:26px}
-.card{background:var(--card);border:1px solid rgba(148,184,220,.14);border-radius:18px;padding:28px 22px;transition:transform .35s,border-color .35s,box-shadow .35s}
-.card:hover{transform:translateY(-8px) scale(1.02);border-color:var(--accent);box-shadow:0 18px 36px rgba(0,0,0,.4)}
-.card .icon{font-size:2rem;margin-bottom:10px}
-.card h3{margin-bottom:6px}
-.card p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
-.fact{background:var(--card);border-radius:14px;padding:18px 20px;border-left:4px solid var(--accent2)}
-.fact strong{display:block;color:var(--accent);font-size:.82rem;text-transform:uppercase;letter-spacing:1.5px}
-footer{text-align:center;color:var(--muted);padding:34px 20px;border-top:1px solid rgba(148,184,220,.14)}
-@media(max-width:640px){nav a{margin-left:10px;font-size:.88rem}.hero{padding-top:100px}main{padding-top:48px}}
-</style>
-</head>
-<body>
-<nav><div class="logo">Khalid Hussain</div><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#connect">Connect</a></div></nav>
-<header class="hero">
-<p class="hello">Hello, I am</p>
-<h1>Khalid <span>Hussain</span></h1>
-<div class="typing">I am a <span id="typed"></span><span class="cursor"></span></div>
-<p>BS Software Engineering student at the University of Larkano, from Larkano, Sindh, Pakistan. Learning C++, Java, Swift &amp; Python, and interested in AI in Education.</p>
-<div><a class="btn primary" href="https://github.com/khalidh25" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/khalid-hussain-425950436" target="_blank" rel="noopener">LinkedIn</a></div>
-</header>
-<main>
-<section id="about" class="reveal">
-<h2>About Me</h2>
-<p class="lead">I am Khalid Hussain, a BS Software Engineering student at the University of Larkano. I come from Larkano, Sindh, Pakistan, and I am building my foundations in programming while exploring how artificial intelligence can improve education and make learning more accessible for everyone.</p>
-<div class="facts">
-<div class="fact"><strong>Degree</strong>BS Software Engineering</div>
-<div class="fact"><strong>University</strong>University of Larkano</div>
-<div class="fact"><strong>Location</strong>Larkano, Sindh, Pakistan</div>
-<div class="fact"><strong>Interest</strong>AI in Education</div>
-</div>
-</section>
-<section id="skills" class="reveal">
-<h2>Skills</h2>
-<p class="lead">Languages and areas I am currently learning and developing.</p>
-<div class="cards">
-<div class="card"><div class="icon">&#9881;&#65039;</div><h3>C++</h3><p>Building strong programming fundamentals and problem-solving skills.</p></div>
-<div class="card"><div class="icon">&#9749;</div><h3>Java</h3><p>Learning object-oriented programming and application development.</p></div>
-<div class="card"><div class="icon">&#128038;</div><h3>Swift</h3><p>Exploring iOS app development with Apple's modern language.</p></div>
-<div class="card"><div class="icon">&#128013;</div><h3>Python</h3><p>Learning Python for programming, problem-solving and AI.</p></div>
-<div class="card"><div class="icon">&#129302;</div><h3>AI in Education</h3><p>Interested in how AI can personalise and improve learning.</p></div>
-</div>
-</section>
-<section id="projects" class="reveal">
-<h2>Projects</h2>
-<p class="lead">Projects I have built while learning software engineering.</p>
-<div class="cards">
-<div class="card"><div class="icon">🤖</div><h3>AI Study Helper</h3><p>A study companion website with a study planner, flashcards and subject guides for OOP Java, DLD, English and Calculus.</p><a class="btn primary" href="https://khalidh25.github.io/ai-study-helper/" target="_blank" rel="noopener">View Project</a></div>
-</div>
-</section>
-<section id="connect" class="reveal">
-<h2>Connect</h2>
-<p class="lead">Find my work and connect with me online.</p>
-<a class="btn primary" href="https://github.com/khalidh25" target="_blank" rel="noopener">GitHub</a>
-<a class="btn ghost" href="https://www.linkedin.com/in/khalid-hussain-425950436" target="_blank" rel="noopener">LinkedIn</a>
-</section>
-</main>
-<footer><p>Khalid Hussain &mdash; Larkano, Sindh, Pakistan</p></footer>
-<script>
-const roles=['Software Engineering Student','C++ Learner','Java Learner','Swift Learner','Python Learner','AI in Education Enthusiast'];
-let r=0,c=0,deleting=false;const el=document.getElementById('typed');
-function type(){const word=roles[r];el.textContent=word.slice(0,c);let delay=deleting?45:85;if(!deleting&&c===word.length){delay=1600;deleting=true;}else if(deleting&&c===0){deleting=false;r=(r+1)%roles.length;delay=350;}c+=deleting?-1:1;setTimeout(type,delay);}
-type();
-const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}});},{threshold:0.15});
-document.querySelectorAll('.reveal').forEach(s=>observer.observe(s));
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Khalid Hussain | Portfolio</title><meta name="description" content="Portfolio of Khalid Hussain, BS Software Engineering student learning Swift, C++, Python and Java."><style>
+*{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Segoe UI,Arial,sans-serif;background:#0b1220;color:#e5edf7;line-height:1.65}nav{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;gap:16px;padding:16px 6vw;background:rgba(11,18,32,.88);backdrop-filter:blur(10px);z-index:5}nav a{color:#9fb0c3;text-decoration:none;margin-left:18px}nav a:hover{color:#38bdf8}.logo{font-weight:800}header{min-height:92vh;display:grid;place-items:center;text-align:center;padding:120px 6vw 70px;background:radial-gradient(circle at 20% 20%,#155e75,transparent 35%),radial-gradient(circle at 80% 30%,#134e4a,transparent 35%),linear-gradient(135deg,#0b1220,#111c30)}h1{font-size:clamp(42px,8vw,84px);line-height:1.05}h2{font-size:clamp(30px,5vw,46px);margin-bottom:14px}h3{font-size:24px;margin-bottom:8px}.sub{font-size:clamp(18px,3vw,26px);color:#7dd3fc;min-height:40px}.lead{max-width:760px;margin:18px auto;color:#cbd5e1;font-size:18px}.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:#0ea5e9;color:white;text-decoration:none;font-weight:700;margin:6px}.btn.alt{background:transparent;border:1px solid #38bdf8;color:#7dd3fc}section{padding:80px 6vw;max-width:1200px;margin:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.card{background:#111c30;border:1px solid #1e3a5f;border-radius:18px;padding:24px;transition:.25s}.card:hover{transform:translateY(-6px);border-color:#38bdf8}pre{background:#020617;color:#a5f3fc;padding:14px;border-radius:12px;overflow:auto;margin:14px 0;font-size:13px}.tag{color:#2dd4bf;font-weight:700}.pill{display:inline-block;background:#12314f;border:1px solid #1d4e79;padding:7px 13px;border-radius:999px;margin:5px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}.num{font-size:36px;font-weight:800;color:#38bdf8}.timeline{border-left:3px solid #0ea5e9;padding-left:24px}.timeline div{margin:24px 0}footer{text-align:center;padding:36px;color:#94a3b8;border-top:1px solid #1e293b}.reveal{animation:fade .8s ease both}@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1}}@media(max-width:700px){nav{flex-direction:column;align-items:center}nav a{margin:0 7px}}
+</style></head><body>
+<nav><span class="logo">KHALID HUSSAIN</span><span><a href="#about">About</a><a href="#languages">Languages</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></span></nav>
+<header><div><p class="tag">BS Software Engineering • University of Larkano</p><h1>Khalid Hussain</h1><p class="sub" id="role">Software Engineering Student</p><p class="lead">I am a fresher from Larkano, Sindh, Pakistan. I build websites and learning tools, and I am learning Swift, C++, Python and Java — with a special interest in AI in Education.</p><a class="btn" href="#projects">View Projects</a><a class="btn alt" href="https://khalidh25.github.io/ai-study-helper/">AI Study Helper</a><a class="btn alt" href="https://github.com/khalidh25">GitHub</a></div></header>
+<section id="about"><h2>About Me</h2><div class="grid"><div class="card"><h3>Who I am</h3><p>BS Software Engineering student at University of Larkano. I enjoy building websites/apps and learning step by step.</p></div><div class="card"><h3>Interests</h3><p>AI in Education, AI-assisted learning, English-language teaching and learning in Pakistan, bilingualism and translanguaging.</p></div><div class="card"><h3>Goal</h3><p>Become a strong software developer and build useful tools for students in Pakistan and beyond.</p></div></div><br><div class="stats"><div class="card"><div class="num">4</div>Programming languages</div><div class="card"><div class="num">2</div>Live websites</div><div class="card"><div class="num">8</div>Study subjects</div><div class="card"><div class="num">100%</div>Learning mindset</div></div></section>
+<section id="languages"><h2>Programming Languages</h2><p class="lead" style="margin-left:0">Read the code, understand the basic, then solve the mini task yourself.</p><div class="grid"><article class="card reveal"><h3>Swift</h3><p class="tag">iOS apps</p><pre>let name = &quot;Khalid&quot;
+print(&quot;Hello, \(name)!&quot;)</pre><p><b>Learning:</b> Variables, conditions, loops, functions, SwiftUI basics</p><p><b>Mini task:</b> Make a greeting app screen with your name.</p></article><article class="card reveal"><h3>C++</h3><p class="tag">Fast programs & problem solving</p><pre>#include &lt;iostream&gt;
+using namespace std;
+int main(){ cout&lt;&lt;&quot;Hello&quot;; }</pre><p><b>Learning:</b> Input/output, loops, arrays, functions, OOP basics</p><p><b>Mini task:</b> Print table of 5 using a loop.</p></article><article class="card reveal"><h3>Python</h3><p class="tag">AI, data & automation</p><pre>name = &quot;Khalid&quot;
+print(f&quot;Hello {name}&quot;)</pre><p><b>Learning:</b> Variables, lists, loops, functions, files, data basics</p><p><b>Mini task:</b> Count even numbers in a list.</p></article><article class="card reveal"><h3>Java</h3><p class="tag">OOP & Android basics</p><pre>class Main{
+ public static void main(String[] a){
+  System.out.println(&quot;Hello&quot;);
+ }
+}</pre><p><b>Learning:</b> Classes, objects, inheritance, encapsulation, polymorphism</p><p><b>Mini task:</b> Make a Student class with name and marks.</p></article></div></section>
+<section id="skills"><h2>Skills</h2><span class="pill">Swift</span><span class="pill">C++</span><span class="pill">Python</span><span class="pill">Java</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">GitHub</span><span class="pill">GitHub Pages</span><span class="pill">OOP</span><span class="pill">Problem Solving</span><span class="pill">AI in Education</span><span class="pill">Website Building</span></section>
+<section id="projects"><h2>Projects</h2><div class="grid"><article class="card"><h3>AI Study Helper</h3><p class="tag">Learning website • Live</p><p>Basics, examples, tasks and code practice for Swift, C++, Python, Java, DLD, OOP, English and Calculus — with study planner and flashcards.</p><br><a class="btn" href="https://khalidh25.github.io/ai-study-helper/">Open Project</a></article><article class="card"><h3>Portfolio Website</h3><p class="tag">Personal website • Live</p><p>This website — my skills, languages, projects and learning journey in one place.</p><br><a class="btn" href="https://github.com/khalidh25/khalid-portfolio">View Code</a></article><article class="card"><h3>Pocket Kharcha</h3><p class="tag">Student expense tracker • Coming soon</p><p>A simple tracker for daily student expenses — food, travel and study — with totals and charts.</p></article></div></section>
+<section><h2>Learning Journey</h2><div class="timeline"><div><h3>Started Software Engineering</h3><p>BS Software Engineering at University of Larkano — programming, DLD, calculus and English.</p></div><div><h3>Built on GitHub</h3><p>Created GitHub profile, portfolio website and AI Study Helper, all live with GitHub Pages.</p></div><div><h3>Next: AI + Data</h3><p>Learning Python and AI tools, and preparing for data & AI building opportunities.</p></div></div></section>
+<section id="contact"><h2>Connect</h2><p>Find my code and projects online:</p><br><a class="btn" href="https://github.com/khalidh25">GitHub — khalidh25</a><a class="btn alt" href="https://www.linkedin.com/in/khalid-hussain-425950436">LinkedIn</a></section>
+<footer>Made by Khalid Hussain • University of Larkano • Larkano, Sindh, Pakistan</footer>
+<script>const r=["Software Engineering Student","Swift Learner","C++ Learner","Python Learner","Java Learner","AI in Education Enthusiast"];let i=0;setInterval(()=>{i=(i+1)%r.length;document.getElementById('role').textContent=r[i]},2200);</script></body></html>
